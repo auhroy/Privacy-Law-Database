@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "063893330d75cafd",
+    "type": "split",
+    "children": [
+      {
+        "id": "c51d7f5ddc26e8fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3022f2fb23cb7546",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5aa11de529927204",
+    "type": "split",
+    "children": [
+      {
+        "id": "c69fe08d9a657877",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "15168a32752066b9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ad1b92c61b154299",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "263a6b3cf63fd2af",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cccc37c506748107",
+    "type": "split",
+    "children": [
+      {
+        "id": "bbffa31a3f166e33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "95b8ba8cce620464",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Minnesota Internet Privacy Law.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ef25f0d3bcff7bb9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Minnesota Internet Privacy Law.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "6d39e97db3159754",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "64dd6ca6268a3719",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ad68562f2c9e48a5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Minnesota Internet Privacy Law.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3022f2fb23cb7546",
+  "lastOpenFiles": [
+    "Minnesota Internet Privacy Law.md",
+    "1. All Privacy Laws.md",
+    "State Comprehensive Privacy Laws.md",
+    "Minnesota Consumer Data Privacy Act.md",
+    "Maryland Online Data Privacy Act.md",
+    "Louisiana Data Privacy Act.md",
+    "Kentucky Consumer Data Protection Act.md",
+    "Iowa Consumer Data Protection Act.md",
+    "Indiana Consumer Data Protection Act.md",
+    "Delaware Personal Data Privacy Act.md",
+    "Connecticut Data Privacy Act.md",
+    "Colorado Privacy Act.md",
+    "Virginia Consumer Data Protection Act.md",
+    "Vermont Data Privacy and Online Surveillance Act.md",
+    "Utah Consumer Privacy Act.md",
+    "Texas Data Privacy and Security Act.md",
+    "Tennessee Information Protection Act.md",
+    "Rhode Island Data Transparency and Privacy Protection Act.md",
+    "Oregon Consumer Privacy Act.md",
+    "Oklahoma Consumer Data Privacy Act.md",
+    "New Jersey Data Privacy Act.md",
+    "New Hampshire Data Privacy Act.md",
+    "Nevada Chapter 603A.md",
+    "Nevada BNL.md",
+    "Nebraska Data Privacy Act.md",
+    "Montana Consumer Data Privacy Act.md",
+    "State_BNLs"
+  ]
+}
