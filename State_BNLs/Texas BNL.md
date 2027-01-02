@@ -4,8 +4,6 @@
 
 # Texas Breach Notification Law
 
-## Subchapter A. General Provisions
-
 ## § 521.001. SHORT TITLE.
 
 This chapter may be cited as the Identity Theft Enforcement and Protection Act.
@@ -51,8 +49,6 @@ This chapter may be cited as the Identity Theft Enforcement and Protection Act.
 - **(b)** For purposes of this chapter, the term "sensitive personal information" does not include publicly available information that is lawfully made available to the public from the federal government or a state or local government.
 
 *Added by Acts 2007, 80th Leg., R.S., Ch. 885 (H.B. 2278), Sec. 2.01, eff. April 1, 2009. Amended by: Acts 2009, 81st Leg., R.S., Ch. 419 (H.B. 2004), Sec. 1, eff. September 1, 2009.*
-
-## Subchapter B. Identity Theft
 
 ## § 521.051. UNAUTHORIZED USE OR POSSESSION OF PERSONAL IDENTIFYING INFORMATION.
 
@@ -155,8 +151,6 @@ This chapter may be cited as the Identity Theft Enforcement and Protection Act.
         - **(C)** maintain only the most recently updated listing on the attorney general's website.
 
 *Added by Acts 2007, 80th Leg., R.S., Ch. 885 (H.B. 2278), Sec. 2.01, eff. April 1, 2009. Amended by: Acts 2009, 81st Leg., R.S., Ch. 419 (H.B. 2004), Sec. 3, eff. September 1, 2009. Acts 2011, 82nd Leg., R.S., Ch. 1126 (H.B. 300), Sec. 14, eff. September 1, 2012. Acts 2013, 83rd Leg., R.S., Ch. 1368 (S.B. 1610), Sec. 1, eff. June 14, 2013. Acts 2019, 86th Leg., R.S., Ch. 1326 (H.B. 4390), Sec. 1, eff. January 1, 2020. Acts 2021, 87th Leg., R.S., Ch. 496 (H.B. 3746), Sec. 1, eff. September 1, 2021. Acts 2023, 88th Leg., R.S., Ch. 246 (S.B. 768), Sec. 1, eff. September 1, 2023. A VICTIM OF IDENTITY THEFT*
-
-## Subchapter D. Remedies
 
 ## § 521.151. CIVIL PENALTY; INJUNCTION.
 

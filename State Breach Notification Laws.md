@@ -4,25 +4,6 @@
 
 # State Data Breach Notification Laws
 
-NOTE: Manually verify (9). I transcribed these from web pages, with no automated check against the source:
-
-- Arkansas
-- California
-- Colorado
-- Illinois
-- Mississippi
-- New Hampshire
-- New York
-- Tennessee
-- Wisconsin
-
-Not done yet (5):
-
-- Georgia
-- Hawaii
-- New Jersey
-- New Mexico
-- Oklahoma
 
 ## Links:
 
