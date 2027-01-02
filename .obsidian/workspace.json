@@ -16,6 +16,23 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "568c7516ada68a67",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "State Generative AI Laws.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "State Generative AI Laws"
+            }
           }
         ]
       }
@@ -186,8 +203,15 @@
   },
   "active": "3022f2fb23cb7546",
   "lastOpenFiles": [
-    "Minnesota Internet Privacy Law.md",
+    "Other State Laws.md",
     "1. All Privacy Laws.md",
+    "State Surveillance Pricing Laws.md",
+    "State Health Privacy Laws.md",
+    "State Generative AI Laws.md",
+    "Federal Laws.md",
+    "State Genetic Privacy Laws.md",
+    "Nevada BNL.md",
+    "Minnesota Internet Privacy Law.md",
     "State Comprehensive Privacy Laws.md",
     "Minnesota Consumer Data Privacy Act.md",
     "Maryland Online Data Privacy Act.md",
@@ -205,13 +229,6 @@
     "Tennessee Information Protection Act.md",
     "Rhode Island Data Transparency and Privacy Protection Act.md",
     "Oregon Consumer Privacy Act.md",
-    "Oklahoma Consumer Data Privacy Act.md",
-    "New Jersey Data Privacy Act.md",
-    "New Hampshire Data Privacy Act.md",
-    "Nevada Chapter 603A.md",
-    "Nevada BNL.md",
-    "Nebraska Data Privacy Act.md",
-    "Montana Consumer Data Privacy Act.md",
     "State_BNLs"
   ]
 }

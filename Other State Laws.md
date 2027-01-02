@@ -26,17 +26,22 @@
 
 - TBD
 
-### State Genetic Privacy Laws
+### [State Genetic Privacy Laws](<State Genetic Privacy Laws.md>)
 
-- [State Genetic Privacy Laws](<State Genetic Privacy Laws.md>)
+- <a class="internal-link" href="Connecticut Genetic Data Privacy Law.md">Connecticut Genetic Data Privacy Law</a>
 
-### State Online Privacy Protection Acts (OPPA)
+### [State Online Privacy Protection Acts (OPPA)](<State Online Privacy Protection Acts.md>)
 
-- [State Online Privacy Protection Acts (OPPA)](<State Online Privacy Protection Acts.md>)
+- <a class="internal-link" href="California Online Privacy Protection Act.md">California Online Privacy Protection Act (CalOPPA)</a>
+- <a class="internal-link" href="Delaware Online Privacy and Protection Act.md">Delaware Online Privacy and Protection Act (DelOPPA)</a>
 
-### State Surveillance Pricing Laws
+### [State Surveillance Pricing Laws](<State Surveillance Pricing Laws.md>)
 
-- [State Surveillance Pricing Laws](<State Surveillance Pricing Laws.md>)
+- <a class="internal-link" href="Connecticut Surveillance Pricing Law.md">Connecticut Surveillance Pricing Law</a>
+- <a class="internal-link" href="District of Columbia Surveillance Pricing Law.md">DC RESALE Amendment Act</a>
+- <a class="internal-link" href="Maryland Surveillance Pricing Law.md">Maryland Protection From Predatory Pricing Act</a>
+- <a class="internal-link" href="New Jersey Surveillance Pricing Law.md">New Jersey Fair Price Protection Act</a>
+- <a class="internal-link" href="New York Surveillance Pricing Law.md">New York Algorithmic Pricing Disclosure Act</a>
 
 ### Uncategorized
 
